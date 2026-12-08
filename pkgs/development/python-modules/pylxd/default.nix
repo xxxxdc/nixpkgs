@@ -27,6 +27,8 @@ buildPythonPackage rec {
     hash = "sha256-s3BdHZFNkXRT1MoLQCQ4+XPPFanZNZVgOSmYhJkx7JE=";
   };
 
+  patches = [ ./CVE-2026-140083.patch ];
+
   pythonRelaxDeps = [ "urllib3" ];
 
   build-system = [ setuptools ];
